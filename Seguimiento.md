@@ -1,4 +1,8 @@
 
+
+<img src="https://i3.wp.com/tiempodenegocios.com/wp-content/uploads/2016/04/herramienta-de-seo.jpg" alt="Imagen Seguimiento"  >
+
+
 <h4>19/11/2019 Reunidos Todos</h4>
 
 - Primer contacto
