@@ -1,8 +1,4 @@
-Welcome to the Didaktikapp wiki!
 
-
-Seguimiento
-------------------------------------------------------------------------
 <h4>19/11/2019 Reunidos Todos</h4>
 
 - Primer contacto
